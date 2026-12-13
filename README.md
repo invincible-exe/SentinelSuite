@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # SentinelSuite
 =======
 # 🛡️ Cyber Safety Toolkit
@@ -91,4 +91,4 @@ pq.score_quiz({1: 0, 2: 1})["percent"]
 - The crack-time figure assumes a fast hash and a very fast offline attacker.
   Slow, salted server-side hashing (bcrypt, scrypt, Argon2) buys far more time
   than any password-composition rule.
->>>>>>> 48181de (Initial commit: Cyber Safety Toolkit Streamlit app)
+
