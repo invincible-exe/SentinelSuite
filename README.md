@@ -1,6 +1,6 @@
 
 # SentinelSuite
-=======
+
 # 🛡️ Cyber Safety Toolkit
 
 A small Streamlit app for everyday security hygiene: check how strong a password
